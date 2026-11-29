@@ -9,15 +9,15 @@
 
 /* ---------- 1. Variablen ---------- */
 :root {
-  --bg: #0b1220;
-  --surface: #111a2b;
-  --surface-2: #162236;
+  --bg: #121212;
+  --surface: #1c1c1e;
+  --surface-2: #26262a;
   --text: #e8edf5;
   --muted: #9aa8bd;
   --accent: #8b1e3f;
   --accent-hover: #a8324f;
-  --accent-soft: rgba(79, 140, 255, 0.12);
-  --border: #24324a;
+  --accent-soft: rgba(139, 30, 63, 0.12);
+  --border: #333338;
   --error: #ff7a85;
   --success: #4ade80;
 
@@ -280,8 +280,8 @@ body.menu-open .site-header {
   align-items: center;
   padding: calc(var(--header-height) + 3rem) 0 4rem;
   background:
-    radial-gradient(ellipse 60% 50% at 85% 20%, rgba(79, 140, 255, 0.18), transparent 70%),
-    radial-gradient(ellipse 40% 40% at 10% 90%, rgba(79, 140, 255, 0.08), transparent 70%);
+    radial-gradient(ellipse 60% 50% at 85% 20%, rgba(139, 30, 63, 0.18), transparent 70%),
+    radial-gradient(ellipse 40% 40% at 10% 90%, rgba(139, 30, 63, 0.08), transparent 70%);
 }
 
 .hero-inner {
@@ -338,7 +338,7 @@ body.menu-open .site-header {
 
 .page-hero {
   padding: calc(var(--header-height) + 4rem) 0 3rem;
-  background: radial-gradient(ellipse 60% 70% at 85% 0%, rgba(79, 140, 255, 0.16), transparent 70%);
+  background: radial-gradient(ellipse 60% 70% at 85% 0%, rgba(139, 30, 63, 0.16), transparent 70%);
 }
 
 .section { padding: 6rem 0; }
