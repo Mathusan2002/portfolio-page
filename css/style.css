@@ -9,15 +9,15 @@
 
 /* ---------- 1. Variablen ---------- */
 :root {
-  --bg: #121212;
-  --surface: #1c1c1e;
-  --surface-2: #26262a;
+  --bg: #2a0a16;
+  --surface: rgba(255, 255, 255, 0.05);
+  --surface-2: rgba(255, 255, 255, 0.08);
   --text: #e8edf5;
   --muted: #9aa8bd;
   --accent: #8b1e3f;
   --accent-hover: #a8324f;
   --accent-soft: rgba(139, 30, 63, 0.12);
-  --border: #333338;
+  --border: rgba(255, 255, 255, 0.12);
   --error: #ff7a85;
   --success: #4ade80;
 
@@ -46,7 +46,8 @@ body {
   font-size: 1.0625rem;
   line-height: 1.65;
   color: var(--text);
-  background: var(--bg);
+  background: linear-gradient(160deg, #5a1428 0%, #2a0a16 45%, #12060b 100%);
+  background-attachment: fixed;
   overflow-x: hidden;
 }
 
