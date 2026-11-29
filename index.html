@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mathusan Mariathas · IT-Supporter &amp; Student Digital Business &amp; AI</title>
+  <meta name="description" content="Portfolio von Mathusan Mariathas: IT-Supporter und Student BSc Digital Business & AI an der Berner Fachhochschule.">
+  <meta name="theme-color" content="#0b1220">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <!-- ===== Kopfzeile mit Navigation ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Startseite">MM<span>.</span></a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bar"></span>
+        <span class="visually-hidden">Menü öffnen</span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="index.html#ueber-mich">Über mich</a></li>
+          <li><a href="index.html#skills">Skills</a></li>
+          <li><a href="lebenslauf.html">Lebenslauf</a></li>
+          <li><a href="projekte.html">Projekte</a></li>
+          <li><a class="btn btn-small" href="index.html#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="start">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow reveal">Bern, Schweiz</p>
+          <h1 class="reveal">Mathusan Mariathas</h1>
+          <p class="hero-role reveal">IT-Supporter · Student BSc Digital Business &amp; AI</p>
+          <p class="hero-lead reveal">
+            Was für mich im IT-Support mit dem Lösen von Tickets begann, hat mein Interesse
+            dafür geweckt, wie Technologie Unternehmen wirklich weiterbringen kann. Deshalb
+            studiere ich heute Digital Business &amp; AI an der BFH.
+          </p>
+          <div class="hero-actions reveal">
+            <a class="btn" href="projekte.html">Projekte ansehen</a>
+            <a class="btn btn-outline" href="lebenslauf.html">Lebenslauf</a>
+          </div>
+        </div>
+
+        <!-- Zahlen werden aus js/content.js geladen -->
+        <ul class="hero-stats reveal" id="hero-stats" aria-label="Kennzahlen"></ul>
+      </div>
+    </section>
+
+    <!-- ===== Über mich ===== -->
+    <section class="section" id="ueber-mich">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow reveal">Über mich</p>
+          <h2 class="reveal">Vom KV ins IT-Support-Team</h2>
+        </div>
+        <div class="reveal">
+          <p>
+            Angefangen habe ich mit der KV-Lehre beim Bundesamt für Bauten und Logistik.
+            Dort war ich schnell die Person, die man bei Computerproblemen gefragt hat, und
+            habe als Super User für GEVER gemerkt, dass mir IT mehr Spass macht als Rechnungen.
+          </p>
+          <p>
+            Danach ging es als IT-Champion zur Zürich Versicherung und 2024 zur Securitas Gruppe,
+            wo ich Nutzerinnen und Nutzer in der ganzen DACH-Region betreue, auch im Pikett.
+            Parallel habe ich das HF-Diplom in Wirtschaftsinformatik gemacht und studiere jetzt
+            Digital Business &amp; AI an der BFH. In der Freizeit spiele ich Fussball und gehe ins Fitness.
+          </p>
+          <ul class="fact-list">
+            <li><span>Fokus</span> IT-Support &amp; Service Management</li>
+            <li><span>Studium</span> BSc Digital Business &amp; AI, BFH</li>
+            <li><span>Sprachen</span> Deutsch, Tamilisch, Englisch, Französisch</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <p class="eyebrow reveal">Skills</p>
+        <h2 class="reveal">Womit ich täglich arbeite</h2>
+
+        <div class="skills-layout">
+          <!-- Skill-Gruppen werden aus js/content.js erzeugt -->
+          <div class="skill-groups" id="skill-groups"></div>
+
+          <div class="card chart-card reveal">
+            <h3>Schwerpunkte</h3>
+            <p class="muted small">Selbsteinschätzung auf einer Skala von 1 bis 5</p>
+            <div class="chart-wrap">
+              <canvas id="skills-chart" aria-label="Balkendiagramm meiner Skills" role="img"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Ausgewählte Projekte ===== -->
+    <section class="section" id="projekte">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow reveal">Projekte</p>
+            <h2 class="reveal">Ein paar Projekte</h2>
+          </div>
+          <a class="link-arrow reveal" href="projekte.html">Alle Projekte</a>
+        </div>
+        <!-- Die 3 Projekte mit "featured: true" aus js/content.js -->
+        <div class="card-grid" id="featured-projects"></div>
+      </div>
+    </section>
+
+    <!-- ===== Kontakt ===== -->
+    <section class="section section-alt" id="kontakt">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow reveal">Kontakt</p>
+          <h2 class="reveal">Schreib mir</h2>
+          <p class="reveal">
+            Ob Frage zum Studium, ein Job oder einfach ein Austausch: Ich freue mich über
+            eine Nachricht, per Formular, E-Mail oder LinkedIn.
+          </p>
+          <ul class="contact-links reveal" id="contact-links"></ul>
+        </div>
+
+        <form class="card contact-form reveal" id="contact-form" novalidate>
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required minlength="2">
+            <p class="form-error" aria-live="polite"></p>
+          </div>
+          <div class="form-field">
+            <label for="email">E-Mail</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+            <p class="form-error" aria-live="polite"></p>
+          </div>
+          <div class="form-field">
+            <label for="message">Nachricht</label>
+            <textarea id="message" name="message" rows="5" required minlength="10"></textarea>
+            <p class="form-error" aria-live="polite"></p>
+          </div>
+          <button class="btn" type="submit">Nachricht senden</button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span class="js-year"></span> Mathusan Mariathas</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/github.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
