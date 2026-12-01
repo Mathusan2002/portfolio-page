@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lebenslauf · Mathusan Mariathas</title>
+  <meta name="description" content="Lebenslauf von Mathusan Mariathas: Berufserfahrung, Ausbildung und Zertifikate.">
+  <meta name="theme-color" content="#2a0a16">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="cv">
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <!-- ===== Kopfzeile mit Navigation ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Startseite">MM<span>.</span></a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bar"></span>
+        <span class="visually-hidden">Menü öffnen</span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="index.html#ueber-mich">Über mich</a></li>
+          <li><a href="index.html#skills">Skills</a></li>
+          <li><a href="lebenslauf.html">Lebenslauf</a></li>
+          <li><a href="projekte.html">Projekte</a></li>
+          <li><a class="btn btn-small" href="index.html#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow reveal">Lebenslauf</p>
+        <h1 class="reveal">Erfahrung &amp; Ausbildung</h1>
+        <p class="hero-lead reveal">
+          Meine Stationen seit der Lehre, dazu die Aus- und Weiterbildungen,
+          die ich nebenbei gemacht habe.
+        </p>
+        <div class="hero-actions reveal">
+          <button class="btn btn-outline js-print" type="button">Als PDF speichern</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Berufserfahrung (aus js/content.js) ===== -->
+    <section class="section" id="erfahrung">
+      <div class="container">
+        <h2 class="reveal">Berufserfahrung</h2>
+        <ol class="timeline" id="experience-list"></ol>
+      </div>
+    </section>
+
+    <!-- ===== Ausbildung (aus js/content.js) ===== -->
+    <section class="section section-alt" id="ausbildung">
+      <div class="container">
+        <h2 class="reveal">Aus- &amp; Weiterbildung</h2>
+        <ol class="timeline" id="education-list"></ol>
+      </div>
+    </section>
+
+    <!-- ===== Zertifikate & Sprachen ===== -->
+    <section class="section" id="zertifikate">
+      <div class="container two-col">
+        <div>
+          <h2 class="reveal">Zertifikate</h2>
+          <div class="cert-grid" id="certificate-list"></div>
+        </div>
+        <div>
+          <h2 class="reveal">Sprachen</h2>
+          <ul class="language-list" id="language-list"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span class="js-year"></span> Mathusan Mariathas</p>
+    </div>
+  </footer>
+
+  <script src="js/content.js"></script>
+  <script src="js/github.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
