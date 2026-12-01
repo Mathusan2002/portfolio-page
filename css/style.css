@@ -834,3 +834,10 @@ body.menu-open .site-header {
   .timeline-item::before { left: 0; }
   .timeline-period { text-align: left; }
 }
+.hero-visual { display: grid; gap: 2rem; justify-items: center; }
+.avatar {
+  width: 180px; height: 180px;
+  border-radius: 50%;
+  background: url("../img/profil.jpg") center / cover;
+  border: 4px solid var(--accent);
+}
