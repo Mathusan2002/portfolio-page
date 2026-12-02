@@ -26,4 +26,5 @@ js/content.js     alle Texte und Daten (hier wird Inhalt geändert)
 js/github.js      Anbindung an die GitHub API mit Cache
 js/main.js        Navigation, Animationen, Diagramm, Formular, Filter
 img/favicon.svg   Tab-Symbol
+img/profil.jpg    Profilbild auf der Startseite
 ```
