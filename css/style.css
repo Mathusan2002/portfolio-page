@@ -17,6 +17,8 @@
   --accent: #8b1e3f;
   --accent-hover: #a8324f;
   --accent-soft: rgba(139, 30, 63, 0.12);
+  --accent-text: #f08aa6;
+  --accent-text-hover: #f6b3c5;
   --border: rgba(255, 255, 255, 0.12);
   --error: #ff7a85;
   --success: #4ade80;
@@ -68,15 +70,15 @@ h3 { font-size: 1.2rem; font-weight: 600; }
 p { margin: 0 0 1em; }
 
 a {
-  color: var(--accent);
+  color: var(--accent-text);
   text-decoration: none;
   transition: color 0.2s;
 }
 
-a:hover { color: var(--accent-hover); }
+a:hover { color: var(--accent-text-hover); }
 
 :focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--accent-text);
   outline-offset: 3px;
   border-radius: 4px;
 }
@@ -114,7 +116,7 @@ img { max-width: 100%; display: block; }
 .skip-link:focus { top: 1rem; color: #fff; }
 
 .eyebrow {
-  color: var(--accent);
+  color: var(--accent-text);
   font-size: 0.85rem;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -462,9 +464,9 @@ body.menu-open .site-header {
 
 .badge {
   padding: 0.2rem 0.7rem;
-  border: 1px solid var(--accent);
+  border: 1px solid var(--accent-text);
   border-radius: 999px;
-  color: var(--accent);
+  color: var(--accent-text);
   font-size: 0.8rem;
   font-weight: 600;
 }
@@ -584,7 +586,7 @@ body.menu-open .site-header {
 .timeline h3 { margin-bottom: 0.2em; }
 
 .timeline-org {
-  color: var(--accent);
+  color: var(--accent-text);
   font-weight: 500;
 }
 
@@ -801,7 +803,7 @@ body.menu-open .site-header {
   }
 
   .site-nav a[aria-current="page"]::after { display: none; }
-  .site-nav a[aria-current="page"] { color: var(--accent); }
+  .site-nav a[aria-current="page"] { color: var(--accent-text); }
   .site-nav li:last-child { border: 0; padding-top: 1.5rem; }
   .site-nav .btn { width: 100%; padding: 0.9rem; }
 
