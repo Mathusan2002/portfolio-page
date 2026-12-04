@@ -817,7 +817,7 @@ body.menu-open .site-header {
   .card-grid,
   .cert-grid { grid-template-columns: 1fr; }
   .hero-stats { gap: 0.6rem; }
-  .hero-stats li { padding: 0.8rem; }
+  .hero-stats li { padding: 0.8rem; text-align: center; }
   .hero-stats strong { font-size: 1.5rem; }
   .hero-stats span { font-size: 0.8rem; }
   .hero-actions .btn { flex: 1 1 100%; }
