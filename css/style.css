@@ -820,6 +820,7 @@ body.menu-open .site-header {
   .hero-stats li { padding: 0.8rem; text-align: center; }
   .hero-stats strong { font-size: 1.5rem; }
   .hero-stats span { font-size: 0.8rem; }
+  .contact-links a { font-size: 0.85rem; }
   .hero-actions .btn { flex: 1 1 100%; }
   .section-head { flex-direction: column; align-items: start; }
   .toolbar { flex-direction: column; align-items: stretch; }
