@@ -15,7 +15,7 @@ const CONTENT = {
 
   // Kennzahlen im Hero-Bereich
   stats: [
-    { value: "3+", label: "Jahre IT-Support" },
+    { value: "3+", label: "Jahre IT" },
     { value: "6", label: "Zertifikate" },
     { value: "4", label: "Sprachen" }
   ],
