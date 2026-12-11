@@ -10,7 +10,10 @@ const CONTENT = {
     name: "Mathusan Mariathas",
     email: "mathusan.mariathas@hotmail.com",
     githubUser: "Mathusan2002",
-    linkedin: "https://www.linkedin.com/in/mathusan-mariathas-014184234"
+    linkedin: "https://www.linkedin.com/in/mathusan-mariathas-014184234",
+    // Formspree: hier nur die ID aus deiner Formular-Adresse einsetzen.
+    // Beispiel: Adresse https://formspree.io/f/abcdwxyz  ->  formspreeId: "abcdwxyz"
+    formspreeId: "mwlblbrn"
   },
 
   // Kennzahlen im Hero-Bereich

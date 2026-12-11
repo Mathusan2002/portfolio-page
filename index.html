@@ -157,6 +157,11 @@
             <textarea id="message" name="message" rows="5" required minlength="10"></textarea>
             <p class="form-error" aria-live="polite"></p>
           </div>
+          <!-- Spam-Schutz: Dieses Feld ist unsichtbar. Menschen lassen es leer, Spam-Bots füllen es aus. -->
+          <div class="form-honeypot" aria-hidden="true">
+            <label for="website">Website</label>
+            <input id="website" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+          </div>
           <button class="btn" type="submit">Nachricht senden</button>
           <p class="form-status" id="form-status" role="status"></p>
         </form>

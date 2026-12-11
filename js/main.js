@@ -269,7 +269,8 @@ function setupContactForm() {
     return message === "";
   }
 
-  const fields = form.querySelectorAll("input, textarea");
+  const fields = form.querySelectorAll(".form-field input, .form-field textarea");
+  const submitButton = form.querySelector("button[type='submit']");
 
   // Fehler sofort entfernen, sobald die Eingabe korrigiert wird
   fields.forEach(function (field) {
@@ -279,7 +280,7 @@ function setupContactForm() {
     });
   });
 
-  form.addEventListener("submit", function (event) {
+  form.addEventListener("submit", async function (event) {
     event.preventDefault();
     let allValid = true;
     fields.forEach(function (field) {
@@ -293,19 +294,34 @@ function setupContactForm() {
       return;
     }
 
-    // Keine eigene Server-Logik auf GitHub Pages: das E-Mail-Programm wird mit der Nachricht geöffnet
-    const name = document.getElementById("name").value.trim();
-    const email = document.getElementById("email").value.trim();
-    const message = document.getElementById("message").value.trim();
-    const subject = "Anfrage über Portfolio von " + name;
-    const body = message + "\n\n" + name + "\n" + email;
-    window.location.href = "mailto:" + CONTENT.profile.email +
-      "?subject=" + encodeURIComponent(subject) +
-      "&body=" + encodeURIComponent(body);
+    // GitHub Pages hat keinen eigenen Server. Darum schickt Formspree die Nachricht per E-Mail an mich.
+    const formData = new FormData(form);
+    formData.append("_subject", "Neue Nachricht über dein Portfolio von " + formData.get("name"));
 
-    status.textContent = "Danke! Dein E-Mail-Programm wurde mit deiner Nachricht geöffnet.";
-    status.className = "form-status is-success";
-    form.reset();
+    submitButton.disabled = true;
+    submitButton.textContent = "Wird gesendet …";
+    status.textContent = "";
+    status.className = "form-status";
+
+    try {
+      const response = await fetch("https://formspree.io/f/" + CONTENT.profile.formspreeId, {
+        method: "POST",
+        body: formData,
+        headers: { Accept: "application/json" }
+      });
+      if (!response.ok) throw new Error("Formspree antwortet mit Status " + response.status);
+
+      status.textContent = "Danke! Deine Nachricht ist angekommen. Ich melde mich so schnell wie möglich.";
+      status.className = "form-status is-success";
+      form.reset();
+    } catch (error) {
+      status.textContent = "Das Senden hat leider nicht geklappt. Bitte versuche es später nochmals " +
+        "oder schreib mir direkt an " + CONTENT.profile.email + ".";
+      status.className = "form-status is-error";
+    } finally {
+      submitButton.disabled = false;
+      submitButton.textContent = "Nachricht senden";
+    }
   });
 }
 
