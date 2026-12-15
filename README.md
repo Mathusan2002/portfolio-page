@@ -8,6 +8,7 @@ Persönliche Portfolio-Website, erstellt im Modul **Web Engineering** an der Ber
 - `index.html` – Startseite mit Hero, Über mich, Skills (Chart.js), ausgewählten Projekten und Kontaktformular (sendet echte Nachrichten über Formspree)
 - `lebenslauf.html` – Berufserfahrung, Ausbildung, Zertifikate und Sprachen als Zeitleiste, mit Lebenslauf als PDF zum Herunterladen
 - `projekte.html` – alle Projekte mit Filter, Suche und Seitenwechsel; öffentliche Repositories kommen live über die GitHub API
+- `datenschutz.html` – Datenschutzerklärung (Kontaktformular, Hosting, Rechte); verlinkt im Footer und unter dem Kontaktformular
 
 ## Technik
 - HTML5, CSS3 (Grid, Flexbox, Media Queries, CSS-Variablen), Vanilla JavaScript
@@ -22,6 +23,7 @@ Persönliche Portfolio-Website, erstellt im Modul **Web Engineering** an der Ber
 index.html        Startseite
 lebenslauf.html   Lebenslauf
 projekte.html     Projekte
+datenschutz.html  Datenschutzerklärung
 README.md         diese Beschreibung
 .gitignore        Dateien, die Git ignoriert
 css/style.css     Design und Responsive-Regeln
